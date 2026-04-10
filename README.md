@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Zeyad 👋
 
-<!--
-**xZiAd01/xZiAd01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student @ KAU (Top 3)
+🤖 Interested in AI, Backend Systems, and Automation
+🚀 Building intelligent systems using Python & PyTorch
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I Do
+
+* Machine Learning & Deep Learning (CNN, NLP)
+* Backend Development (APIs, Systems Design)
+* Problem Solving & Algorithms
+
+---
+
+## 🚀 Featured Projects
+
+🔹 Image Classifier (CNN)
+🔹 NLP Summarization Tool
+🔹 Multi-threaded Restaurant Simulation
+
+---
+
+## 🛠 Tech Stack
+
+* Python, Java, C++
+* PyTorch, NumPy
+* Git, Linux
+
+---
+
+## 📫 Contact Me
+
+* Email: [ziadmsfer1424@gmail.com](mailto:ziadmsfer1424@gmail.com)
+* LinkedIn: ‏linkedin.com/in/zeyadmalghamdi 
